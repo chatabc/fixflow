@@ -377,6 +377,10 @@ Implemented endpoints:
 
 More detail lives in [docs/mvp.md](docs/mvp.md), [docs/architecture.md](docs/architecture.md), and [docs/roadmap.md](docs/roadmap.md).
 
+## License
+
+FixFlow is available under the [MIT License](LICENSE).
+
 ## Project Hygiene
 
 - Contribution guide: [CONTRIBUTING.md](CONTRIBUTING.md)

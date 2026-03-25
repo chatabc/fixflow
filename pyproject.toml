@@ -9,6 +9,7 @@ description = "A narrow MVP for a code-governance and security-fix agent."
 readme = "README.md"
 requires-python = ">=3.12"
 authors = [{ name = "Codex + User" }]
+license = { text = "MIT" }
 dependencies = [
   "fastapi>=0.115,<1.0",
   "pydantic>=2.11,<3.0",
