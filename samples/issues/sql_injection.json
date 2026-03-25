@@ -1,0 +1,11 @@
+﻿{
+  "provider": "github",
+  "repository": "acme/demo-api",
+  "external_id": "GHSA-2026-DEMO-001",
+  "title": "Sanitize request input before SQL query construction",
+  "description": "Static analysis found string interpolation inside a SQL query in app/search.py. User-provided request parameters are concatenated into the query string without parameter binding.",
+  "severity": "high",
+  "labels": ["security", "sql-injection", "backend"],
+  "local_repository_path": "fixtures/repos/demo_api",
+  "validation_command": "python -m unittest discover -s tests -t ."
+}

@@ -1,0 +1,17 @@
+﻿__pycache__/
+*.py[cod]
+*.egg-info/
+.coverage
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.venv/
+build/
+dist/
+.fixflow/
+/.tmp*/
+/.tmp*
+/tmp_*
+/zz_test_patch.txt
+/compose.yaml
+node_modules/

@@ -1,0 +1,20 @@
+﻿{
+  "action": "opened",
+  "repository": {
+    "id": 101,
+    "full_name": "acme/demo-api"
+  },
+  "issue": {
+    "number": 421,
+    "title": "Sanitize request input before SQL query construction",
+    "body": "Static analysis found SQL query string interpolation in app/search.py. The user-supplied username reaches the query without parameter binding.",
+    "labels": [
+      {"name": "security"},
+      {"name": "sql-injection"},
+      {"name": "severity:high"}
+    ]
+  },
+  "sender": {
+    "login": "security-bot"
+  }
+}

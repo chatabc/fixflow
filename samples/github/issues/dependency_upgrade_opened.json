@@ -1,0 +1,20 @@
+﻿{
+  "action": "opened",
+  "repository": {
+    "id": 202,
+    "full_name": "acme/dependency-service"
+  },
+  "issue": {
+    "number": 88,
+    "title": "Upgrade vulnerable dependency pin in requirements",
+    "body": "Dependency scanning reported that requests==2.25.0 should be upgraded to a safe version in requirements.txt.",
+    "labels": [
+      {"name": "dependency-upgrade"},
+      {"name": "supply-chain"},
+      {"name": "severity:medium"}
+    ]
+  },
+  "sender": {
+    "login": "dependabot[bot]"
+  }
+}

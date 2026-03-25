@@ -1,0 +1,11 @@
+﻿{
+  "provider": "github",
+  "repository": "acme/dependency-service",
+  "external_id": "GHSA-2026-DEMO-DEP-001",
+  "title": "Upgrade vulnerable dependency pin in requirements",
+  "description": "Dependency scanning reported that requests==2.25.0 should be upgraded to a safe version in requirements.txt.",
+  "severity": "medium",
+  "labels": ["dependency-upgrade", "supply-chain", "backend"],
+  "local_repository_path": "fixtures/repos/dependency_service",
+  "validation_command": "python -m unittest discover -s tests -t ."
+}
